@@ -115,6 +115,33 @@ h1,h2,h3{font-family:'Black Han Sans',sans-serif;font-weight:400;margin:0;line-h
 .disc{margin:14px 0 0;font-size:.8em;color:#7a6658}.route .note{margin:12px 0 0;font-size:.85em;color:var(--mute)}.tmi dd{margin:0;font-size:.88em;color:#5a463a;font-weight:500}
 footer{margin-top:26px;text-align:center;color:var(--mute);font-size:.82em}
 @media(max-width:350px){.chips{grid-template-columns:minmax(0,1fr)}.btns{grid-template-columns:minmax(0,1fr)}}
+
+/* ── 공통: 별표 · 챕터 제목 강조 ── */
+.chip.star{position:relative;overflow:visible}
+.pencil-star{position:absolute;right:-18px;top:-30px;width:44px;height:44px;transform:rotate(12deg);pointer-events:none}
+.story{overflow:visible}
+.story h2{font-size:clamp(30px,8.6vw,40px)!important;line-height:1.15;margin:12px 0 14px!important;letter-spacing:-.5px}
+.story .sticker{font-size:clamp(15px,4vw,17px)}
+
+/* ── 시안 A: 밝은 톤 통일 (크림 바탕 + 흰 카드) ── */
+:root{color-scheme:light;--mute:#7a6658}
+body{background:#FFF7E8;color:var(--ink)}
+.story,.story.y,.story.c{background:#fff;color:var(--ink);border:2.5px solid #3C2517;box-shadow:0 5px 0 #3C2517}
+.story h2{color:#3C2517}
+.story h2 .hl,.hero h1 em{background:linear-gradient(transparent 58%,#FFD36B 58%);color:#3C2517}
+.hero h1{color:#3C2517}
+.hero p{color:#6b5446}
+.btn.ghost{color:#3C2517;border-color:#3C2517;background:#fff}
+.sticker{background:#3C2517;color:#F9AE0C;border-color:#3C2517}
+.sticker.k{background:#3C2517;color:#F9AE0C}
+.hero .cardwrap .sticker{background:#F9AE0C;color:#3C2517}
+.chip,.st,.check li,.story.y .st{background:#FFF7E8}
+.msg.you{background:#F3ECE4}
+.dmhead svg{background:#FFF7E8}
+.fine{background:#FFF7E8}
+.pct b{color:#3C2517;background:#F9AE0C;border-radius:10px;padding:4px 10px}
+.pct span,.small,.route .note,footer{color:#7a6658}
+.route .lead{opacity:1;color:#6b5446}
 </style>
 </head>
 <body>
@@ -134,7 +161,7 @@ footer{margin-top:26px;text-align:center;color:var(--mute);font-size:.82em}
     <div class="chips">
       <div class="chip"><b>1만 원~</b><small>1만 원부터 충전</small></div>
       <div class="chip"><b>앱 · 실물</b><small>모두 이용 가능</small></div>
-      <div class="chip"><b>앱 혜택</b><small>신규 가입 웰컴쿠폰</small></div>
+      <div class="chip star"><svg class="pencil-star" viewBox="0 0 100 100" aria-hidden="true"><defs><filter id="pen" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></defs><g filter="url(#pen)" fill="none" stroke="#E0322B" stroke-linecap="round" stroke-linejoin="round"><path d="M50 7 L61 38 L94 39 L67 59 L77 91 L50 72 L23 92 L33 59 L6 40 L39 37 Z" stroke-width="5.5" opacity=".92"/><path d="M48 10 L60 40 L91 41 L65 60 L75 88 L51 70 L25 89 L35 58 L9 41 L40 38 L47 12" stroke-width="2.6" opacity=".55"/></g></svg><b>앱 혜택</b><small>신규 가입 웰컴쿠폰</small></div>
     </div>
   </section>
 
